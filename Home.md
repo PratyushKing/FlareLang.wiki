@@ -1,4 +1,4 @@
-Welcome to the FlareLang wiki!
+## Welcome to the FlareLang wiki!
 FlareLang is a general purpose, object-oriented, statically-typed fast programming language that has a beautiful simple syntax and can be compiled or interpreted (yes, both are possible, you will understand why soon).
 
 FlareLang compiles programs in a 4-step process, your source code becomes Flare Bytecode that you can directly interpret with no issues or if you want to compile it you it converts this bytecode to another simplified bytecode where all type error checks, possible runtime issues, potentially unsafe code and a much more comprehensive code is formed after which this simplified bytecode becomes into assembly syntax (or transpiled to other common languages) and then the assembler makes the executable.
